@@ -1,0 +1,10 @@
+period,metric,start_year,end_year,start_value,end_value,absolute_change,percent_change
+1987 to 2025,Average quarterly median new-home size (sq ft),1987,2025,1752.5,2144.75,392.25,22.38231098430813
+1987 to 2025,Average people per household,1987,2025,2.66,2.5,-0.16000000000000014,-6.015037593984967
+1987 to 2025,Personal living-space proxy (sq ft/person),1987,2025,658.8345864661654,857.9,199.06541353383454,30.214778887303844
+Home-size peak 2015 to 2025,Average quarterly median new-home size (sq ft),2015,2025,2473.0,2144.75,-328.25,-13.27335220380105
+Home-size peak 2015 to 2025,Average people per household,2015,2025,2.54,2.5,-0.040000000000000036,-1.5748031496063006
+Home-size peak 2015 to 2025,Personal living-space proxy (sq ft/person),2015,2025,973.6220472440945,857.9,-115.72204724409448,-11.885725839061868
+Personal-space peak 2015 to 2025,Average quarterly median new-home size (sq ft),2015,2025,2473.0,2144.75,-328.25,-13.27335220380105
+Personal-space peak 2015 to 2025,Average people per household,2015,2025,2.54,2.5,-0.040000000000000036,-1.5748031496063006
+Personal-space peak 2015 to 2025,Personal living-space proxy (sq ft/person),2015,2025,973.6220472440945,857.9,-115.72204724409448,-11.885725839061868
